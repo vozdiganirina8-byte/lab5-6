@@ -1,5 +1,5 @@
 // Вставте свій ключ з https://home.openweathermap.org/api_keys
-const API_KEY = 'ВАШ_API_KEY';
+const API_KEY = 'e30fbec004d4f59b16e0154a053e0c3e';
 
 const button = document.getElementById('getWeather');
 const weatherDiv = document.getElementById('weather');
